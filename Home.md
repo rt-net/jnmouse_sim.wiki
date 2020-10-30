@@ -11,11 +11,11 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 * master
 * melodic-devel
 
-そのほかのブランチはROSのバージョンごとに分けており、'[ros distribution]-devel'となるように命名しています。
-例えば、ROS Kineticでは`kinetic-devel`にて動作確認を行っており、それにあわせてREADMEを記述しています。
+そのほかのブランチはROSのバージョンごとに分けており、'[ros distribution]-devel'となるように命名しています。  
+例えば、ROS Melodicでは`melodic-devel`にて動作確認を行っており、それにあわせてREADMEを記述しています。
 
-masterが開発用のブランチです。PR等はこちらへ出してください。  
-その他のEOLでないROSディストリビューションのブランチはmasterからコミットを取り込んでいきます。
+`master`が開発用のブランチです。PR等はこちらへ出してください。  
+その他のEOLでないROSディストリビューションのブランチは`master`からコミットを取り込んでいきます。
 
 ## 関連ページ
 
