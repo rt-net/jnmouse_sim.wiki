@@ -23,7 +23,7 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 
 ## パッケージ
 
-* [パッケージ概要](library_overview)
+* [パッケージ概要](LibraryOverview)
 
 ### 関連パッケージ
 
@@ -31,7 +31,7 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 
 ## QuickStart
 
-* [QuickStart](quickstart)
+* [QuickStart](QuickStart)
 
 ## 使用方法
 
