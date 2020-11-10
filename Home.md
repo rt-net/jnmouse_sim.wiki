@@ -17,6 +17,19 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 `master`が開発用のブランチです。PR等はこちらへ出してください。  
 その他のEOLでないROSディストリビューションのブランチは`master`からコミットを取り込んでいきます。
 
+### 動作環境
+
+2020年11月10日現在、以下のバージョンのソフトウェアにて動作環境をしております。  
+その他のバージョンのソフトウェアについては動作確認をしておりません。  
+もし動くことが確認できましたら、ぜひ[issue](https://github.com/rt-net/jnmouse_sim/issues)にて報告をお願いします。
+
+* Ubuntu
+    * Ubuntu 18.04 LTS (Bionic Beaver)
+* ROS
+    * ROS Melodic Morenia
+* Gazebo
+    * Gazebo 9.x
+
 ## 関連ページ
 
 * [製品ページ](https://rt-net.jp/products/jetson-nano-mouse)
