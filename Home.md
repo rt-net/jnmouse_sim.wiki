@@ -36,6 +36,8 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 ## セットアップ方法
 
 * [0. ROSのインストール](Install_0_ROS_Melodic)
+* [1. Jetson Nano Mouse Simulatorのインストール](Install_1_Simulator_Melodic)
+* [2. Jetson Nano Mouse Simulatorの初回起動](Install_2_InitializeSimulator_Melodic)
 
 ## 使用方法
 
