@@ -21,7 +21,7 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 
 2020年11月10日現在、以下のバージョンのソフトウェアにて動作環境をしております。  
 その他のバージョンのソフトウェアについては動作確認をしておりません。  
-もし動くことが確認できましたら、ぜひ[issue](https://github.com/rt-net/jnmouse_sim/issues)にて報告をお願いします。
+もし動くことが確認できましたら、ぜひ[Discussion](https://github.com/rt-net/jnmouse_sim/discussions)または[Issue](https://github.com/rt-net/jnmouse_sim/issues)にて報告をお願いします。
 
 * Ubuntu
     * Ubuntu 18.04 LTS (Bionic Beaver)
